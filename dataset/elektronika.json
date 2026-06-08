@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Smartphones",
+    "items": [
+      {
+        "brand": "Apple",
+        "model": "iPhone 14 Pro",
+        "release": 2022,
+        "color": "Deep Purple",
+        "specs": {
+          "processor": "A16 Bionic",
+          "ram": "6GB",
+          "memory": "128GB",
+          "gpu": "Apple GPU (5-core graphics)",
+          "camera": "48MP + 12MP + 12MP",
+          "battery": "3200 mAh",
+          "resolution": "1179 x 2556 pixels",
+          "operating_system": "iOS"
+        }
+      },
+      {
+        "brand": "Samsung",
+        "model": "Galaxy S23 Ultra",
+        "release": 2023,
+        "color": "Phantom Black",
+        "specs": {
+          "processor": "Snapdragon 8 Gen 2",
+          "ram": "12GB",
+          "memory": "256GB",
+          "gpu": "Adreno 740",
+          "camera": "200MP + 10MP + 10MP + 12MP",
+          "battery": "5000 mAh",
+          "resolution": "1440 x 3088 pixels",
+          "operating_system": "Android"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Smartwatches",
+    "items": [
+      {
+        "brand": "Apple",
+        "model": "Watch Series 8",
+        "release": 2022,
+        "color": "Midnight",
+        "specs": {
+          "screen_size": "1.9 inch",
+          "battery_life": "18 hours",
+          "sensors": ["Heart Rate", "ECG", "Temperature", "GPS"],
+          "compatibility": "iOS"
+        }
+      },
+      {
+        "brand": "Samsung",
+        "model": "Galaxy Watch 5",
+        "release": 2022,
+        "color": "Graphite",
+        "specs": {
+          "screen_size": "1.4 inch",
+          "battery_life": "40 hours",
+          "sensors": ["Heart Rate", "BioActive Sensor", "Sleep Tracker", "GPS"],
+          "compatibility": "Android"
+        }
+      }
+    ]
+  }
+]

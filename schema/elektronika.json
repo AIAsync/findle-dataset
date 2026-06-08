@@ -1,0 +1,4204 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Elektronika Mahsulotlari Sxemasi",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "Kategoriya nomi",
+        "enum": [
+          "Smartphone accessories",
+          "Feature phones",
+          "Smartphones",
+          "Spare parts and repair for smartphones",
+          "Landline phones",
+          "Laptops",
+          "Tablets and e-readers",
+          "Laptop accessories",
+          "Headphones and earphones",
+          "Audio equipment",
+          "Record player accessories",
+          "Peripherals and accessories",
+          "Cables and adapters",
+          "TVs",
+          "Tuners and receivers",
+          "TV accessories",
+          "TV stands and mounts",
+          "TV boxes and media players",
+          "Projectors and accessories for TV",
+          "Digital and satellite TV",
+          "Built-in TVs",
+          "Computer accessories",
+          "Computer components",
+          "Computer peripherals",
+          "Data storage",
+          "Computers",
+          "Software",
+          "Smartwatches",
+          "Straps and bands",
+          "Fitness bands",
+          "Cables and chargers",
+          "Smart gadgets",
+          "Protection for watches and fitness bands",
+          "Office equipment components",
+          "Office equipment",
+          "Accessories and office equipment care",
+          "Gaming consoles",
+          "Gaming mice",
+          "Gaming keyboards",
+          "Gaming headsets",
+          "Games",
+          "Gaming mouse pads",
+          "Gaming monitors",
+          "Gaming laptops",
+          "Gaming wheels and pedals",
+          "VR headsets",
+          "Photography equipment",
+          "Photo and video cameras",
+          "Photo and video camera accessories",
+          "USB hubs",
+          "Battery chargers",
+          "Surge protectors",
+          "Connectors",
+          "Cable protectors",
+          "Extension cords",
+          "Rechargeable batteries",
+          "Cable holders",
+          "Splitters",
+          "Power splitters",
+          "Cable organizers",
+          "Docking stations",
+          "Solar panels and batteries",
+          "Voltage converters",
+          "Cable management boxes",
+          "Electronic alarm clocks",
+          "Projection clocks",
+          "Radio alarm clocks",
+          "Scent alarm clocks and cartridges",
+          "Quadcopter accessories",
+          "Quadcopters / Drones",
+          "Video surveillance",
+          "Smart home",
+          "Home security",
+          "Telescopes",
+          "Eyepieces",
+          "Microscopes",
+          "Theater binoculars",
+          "Microscope accessories",
+          "Telescope accessories",
+          "GPS trackers and beacons",
+          "Hiking navigators",
+          "Car navigators",
+          "Electronic compasses",
+          "Navigator accessories"
+        ]
+      },
+      "items": {
+        "type": "array",
+        "description": "Ushbu kategoriyaga tegishli mahsulotlar ro'yxati",
+        "items": {
+          "type": "object",
+          "properties": {
+            "brand": {
+              "type": "string",
+              "description": "Brend nomi"
+            },
+            "model": {
+              "type": "string",
+              "description": "Model nomi"
+            },
+            "release": {
+              "type": [
+                "string",
+                "integer"
+              ],
+              "description": "Chiqarilgan yili yoki vaqti"
+            },
+            "color": {
+              "type": "string",
+              "description": "Rangi"
+            }
+          },
+          "required": [
+            "brand",
+            "model",
+            "release",
+            "color"
+          ]
+        }
+      }
+    },
+    "required": [
+      "name",
+      "items"
+    ],
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Smartphone accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Smartphone accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (g'ilof, shisha, zaryadlovchi va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi telefon modellari"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility",
+                      "material"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Feature phones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Feature phones texnik xususiyatlari",
+                    "properties": {
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery_capacity": {
+                        "type": "string",
+                        "description": "Batareya sig'imi"
+                      },
+                      "sim_slots": {
+                        "type": "string",
+                        "description": "SIM kartalar soni"
+                      },
+                      "cellular_technology": {
+                        "type": "string",
+                        "description": "Aloqa standarti"
+                      }
+                    },
+                    "required": [
+                      "screen_size",
+                      "battery_capacity",
+                      "sim_slots",
+                      "cellular_technology"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Smartphones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Smartphones texnik xususiyatlari",
+                    "properties": {
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "memory": {
+                        "type": "string",
+                        "description": "Doimiy xotira (ROM)"
+                      },
+                      "gpu": {
+                        "type": "string",
+                        "description": "Grafik protsessor (GPU)"
+                      },
+                      "camera": {
+                        "type": "string",
+                        "description": "Kameralar o'lchami"
+                      },
+                      "battery": {
+                        "type": "string",
+                        "description": "Batareya sig'imi"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati (Resolution)"
+                      },
+                      "operating_system": {
+                        "type": "string",
+                        "description": "Operatsion tizim"
+                      }
+                    },
+                    "required": [
+                      "processor",
+                      "ram",
+                      "memory",
+                      "gpu",
+                      "camera",
+                      "battery",
+                      "resolution",
+                      "operating_system"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Spare parts and repair for smartphones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Spare parts and repair for smartphones texnik xususiyatlari",
+                    "properties": {
+                      "part_type": {
+                        "type": "string",
+                        "description": "Ehtiyot qism turi (ekran, batareya va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi telefon modeli"
+                      },
+                      "quality": {
+                        "type": "string",
+                        "description": "Sifati (Original, High Copy, OEM va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "part_type",
+                      "compatibility",
+                      "quality"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Landline phones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Landline phones texnik xususiyatlari",
+                    "properties": {
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi (simli, simsiz)"
+                      },
+                      "answering_machine": {
+                        "type": "boolean",
+                        "description": "Avtojovob beruvchi borligi"
+                      },
+                      "display": {
+                        "type": "boolean",
+                        "description": "Ekrani borligi"
+                      }
+                    },
+                    "required": [
+                      "connection_type",
+                      "answering_machine",
+                      "display"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Laptops"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Laptops texnik xususiyatlari",
+                    "properties": {
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "storage": {
+                        "type": "string",
+                        "description": "Xotira hajmi va turi (SSD/HDD)"
+                      },
+                      "gpu": {
+                        "type": "string",
+                        "description": "Grafik karta (GPU)"
+                      },
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery": {
+                        "type": "string",
+                        "description": "Batareya quvvati/ishlash vaqti"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati (Resolution)"
+                      },
+                      "operating_system": {
+                        "type": "string",
+                        "description": "Operatsion tizim"
+                      }
+                    },
+                    "required": [
+                      "processor",
+                      "ram",
+                      "storage",
+                      "gpu",
+                      "screen_size",
+                      "battery",
+                      "resolution",
+                      "operating_system"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Tablets and e-readers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Tablets and e-readers texnik xususiyatlari",
+                    "properties": {
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "storage": {
+                        "type": "string",
+                        "description": "Xotira hajmi"
+                      },
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery": {
+                        "type": "string",
+                        "description": "Batareya sig'imi"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish imkoniyatlari (Wi-Fi, LTE, 5G)"
+                      }
+                    },
+                    "required": [
+                      "processor",
+                      "ram",
+                      "storage",
+                      "screen_size",
+                      "battery",
+                      "resolution",
+                      "connectivity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Laptop accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Laptop accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (zaryadlovchi, sumka, taglik va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi noutbuk o'lchamlari/modellari"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility",
+                      "material"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Headphones and earphones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Headphones and earphones texnik xususiyatlari",
+                    "properties": {
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi (Simsiz Bluetooth, Simli)"
+                      },
+                      "battery_life": {
+                        "type": "string",
+                        "description": "Ishlash vaqti"
+                      },
+                      "noise_cancelling": {
+                        "type": "boolean",
+                        "description": "Shovqinni bostirish (ANC) borligi"
+                      },
+                      "frequency_response": {
+                        "type": "string",
+                        "description": "Chastota diapazoni"
+                      }
+                    },
+                    "required": [
+                      "connection_type",
+                      "battery_life",
+                      "noise_cancelling",
+                      "frequency_response"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Audio equipment"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Audio equipment texnik xususiyatlari",
+                    "properties": {
+                      "power_output": {
+                        "type": "string",
+                        "description": "Chiquvchi quvvat (RMS)"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish turlari (Bluetooth, AUX, Optical va h.k.)"
+                      },
+                      "channels": {
+                        "type": "string",
+                        "description": "Kanallar soni (masalan, 2.0, 2.1, 5.1)"
+                      }
+                    },
+                    "required": [
+                      "power_output",
+                      "connectivity",
+                      "channels"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Record player accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Record player accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (igna, tozalagich va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keladigan modellar/brendlar"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Peripherals and accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Peripherals and accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Qurilma turi"
+                      },
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "connection_type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cables and adapters"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cables and adapters texnik xususiyatlari",
+                    "properties": {
+                      "length": {
+                        "type": "string",
+                        "description": "Kabel uzunligi"
+                      },
+                      "connector_type_a": {
+                        "type": "string",
+                        "description": "Konnektor A (kirish)"
+                      },
+                      "connector_type_b": {
+                        "type": "string",
+                        "description": "Konnektor B (chiqish)"
+                      },
+                      "max_transfer_rate": {
+                        "type": "string",
+                        "description": "Maksimal tezlik/quvvat"
+                      }
+                    },
+                    "required": [
+                      "length",
+                      "connector_type_a",
+                      "connector_type_b",
+                      "max_transfer_rate"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "TVs"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "TVs texnik xususiyatlari",
+                    "properties": {
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran diagonal o'lchami"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati (UHD 4K, Full HD va h.k.)"
+                      },
+                      "smart_tv": {
+                        "type": "boolean",
+                        "description": "Smart TV mavjudligi"
+                      },
+                      "display_technology": {
+                        "type": "string",
+                        "description": "Ekran texnologiyasi (OLED, QLED, LED)"
+                      }
+                    },
+                    "required": [
+                      "screen_size",
+                      "resolution",
+                      "smart_tv",
+                      "display_technology"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Tuners and receivers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Tuners and receivers texnik xususiyatlari",
+                    "properties": {
+                      "supported_bands": {
+                        "type": "string",
+                        "description": "Qo'llab-quvvatlanadigan diapazonlar (DVB-T2, DVB-S2 va h.k.)"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish portlari"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Maksimal ruxsat (Resolution)"
+                      }
+                    },
+                    "required": [
+                      "supported_bands",
+                      "connectivity",
+                      "resolution"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "TV accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "TV accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (pult, tozalagich va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "TV stands and mounts"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "TV stands and mounts texnik xususiyatlari",
+                    "properties": {
+                      "mount_type": {
+                        "type": "string",
+                        "description": "O'rnatish turi (devorga, stolga)"
+                      },
+                      "supported_screen_sizes": {
+                        "type": "string",
+                        "description": "Mos keladigan ekran o'lchamlari"
+                      },
+                      "max_weight_capacity": {
+                        "type": "string",
+                        "description": "Maksimal ko'tarish og'irligi"
+                      }
+                    },
+                    "required": [
+                      "mount_type",
+                      "supported_screen_sizes",
+                      "max_weight_capacity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "TV boxes and media players"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "TV boxes and media players texnik xususiyatlari",
+                    "properties": {
+                      "operating_system": {
+                        "type": "string",
+                        "description": "Operatsion tizim (Android TV, Apple tvOS)"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Maksimal aniqlik (4K UHD, Full HD)"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "storage": {
+                        "type": "string",
+                        "description": "Doimiy xotira (ROM)"
+                      },
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      }
+                    },
+                    "required": [
+                      "operating_system",
+                      "resolution",
+                      "ram",
+                      "storage",
+                      "processor"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Projectors and accessories for TV"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Projectors and accessories for TV texnik xususiyatlari",
+                    "properties": {
+                      "brightness": {
+                        "type": "string",
+                        "description": "Yorqinlik (ANSI lumens)"
+                      },
+                      "native_resolution": {
+                        "type": "string",
+                        "description": "Asosiy ruxsat"
+                      },
+                      "projection_size": {
+                        "type": "string",
+                        "description": "Proeksiya o'lchami"
+                      },
+                      "lamp_life": {
+                        "type": "string",
+                        "description": "Lampa ishlash muddati"
+                      }
+                    },
+                    "required": [
+                      "brightness",
+                      "native_resolution",
+                      "projection_size",
+                      "lamp_life"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Digital and satellite TV"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Digital and satellite TV texnik xususiyatlari",
+                    "properties": {
+                      "receiver_type": {
+                        "type": "string",
+                        "description": "Resiver turi"
+                      },
+                      "supported_channels": {
+                        "type": "string",
+                        "description": "Qo'llab-quvvatlanuvchi kanallar/paketlar"
+                      }
+                    },
+                    "required": [
+                      "receiver_type",
+                      "supported_channels"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Built-in TVs"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Built-in TVs texnik xususiyatlari",
+                    "properties": {
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati"
+                      },
+                      "waterproof": {
+                        "type": "boolean",
+                        "description": "Suvga chidamlilik xususiyati"
+                      }
+                    },
+                    "required": [
+                      "screen_size",
+                      "resolution",
+                      "waterproof"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Computer accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Computer accessories texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (sumka, tozalagich va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Computer components"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Computer components texnik xususiyatlari",
+                    "properties": {
+                      "component_type": {
+                        "type": "string",
+                        "description": "Komponent turi (Protsessor, Grafik karta, Tezkor xotira, Ona plata va h.k.)"
+                      },
+                      "socket_interface": {
+                        "type": "string",
+                        "description": "Soket yoki ulanish interfeysi"
+                      },
+                      "capacity_frequency": {
+                        "type": "string",
+                        "description": "Sig'imi yoki ishchi chastotasi"
+                      }
+                    },
+                    "required": [
+                      "component_type",
+                      "socket_interface",
+                      "capacity_frequency"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Computer peripherals"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Computer peripherals texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Periferiya qurilmasi turi (sichqoncha, klaviatura, veb-kamera va h.k.)"
+                      },
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi (simli, simsiz)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos operatsion tizimlar"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "connection_type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Data storage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Data storage texnik xususiyatlari",
+                    "properties": {
+                      "capacity": {
+                        "type": "string",
+                        "description": "Xotira hajmi (GB/TB)"
+                      },
+                      "storage_type": {
+                        "type": "string",
+                        "description": "Xotira turi (Tashqi SSD, Tashqi HDD, Fleshka, SD-karta)"
+                      },
+                      "read_write_speed": {
+                        "type": "string",
+                        "description": "O'qish/yozish tezligi"
+                      },
+                      "interface": {
+                        "type": "string",
+                        "description": "Ulanish interfeysi (USB 3.2, Type-C va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "capacity",
+                      "storage_type",
+                      "read_write_speed",
+                      "interface"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Computers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Computers texnik xususiyatlari",
+                    "properties": {
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "storage": {
+                        "type": "string",
+                        "description": "Tizim xotirasi (SSD/HDD)"
+                      },
+                      "gpu": {
+                        "type": "string",
+                        "description": "Grafik karta (GPU)"
+                      },
+                      "power_supply": {
+                        "type": "string",
+                        "description": "Blok pitaniya quvvati"
+                      },
+                      "operating_system": {
+                        "type": "string",
+                        "description": "O'rnatilgan OS"
+                      }
+                    },
+                    "required": [
+                      "processor",
+                      "ram",
+                      "storage",
+                      "gpu",
+                      "power_supply",
+                      "operating_system"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Software"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Software texnik xususiyatlari",
+                    "properties": {
+                      "license_type": {
+                        "type": "string",
+                        "description": "Litsenziya turi (yillik obuna, umrbod)"
+                      },
+                      "platform_compatibility": {
+                        "type": "string",
+                        "description": "Mos keladigan OS (Windows, macOS)"
+                      },
+                      "validity": {
+                        "type": "string",
+                        "description": "Amal qilish muddati"
+                      }
+                    },
+                    "required": [
+                      "license_type",
+                      "platform_compatibility",
+                      "validity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Smartwatches"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Smartwatches texnik xususiyatlari",
+                    "properties": {
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery_life": {
+                        "type": "string",
+                        "description": "Ishlash muddati (kunda)"
+                      },
+                      "sensors": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Datchiklar ro'yxati (yurak urishi, GPS va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi platformalar (iOS, Android)"
+                      }
+                    },
+                    "required": [
+                      "screen_size",
+                      "battery_life",
+                      "sensors",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Straps and bands"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Straps and bands texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keladigan soat modellari/o'lchami"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali (silikon, charm, metal)"
+                      },
+                      "width": {
+                        "type": "string",
+                        "description": "Kengligi (masalan, 20mm, 22mm)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "material",
+                      "width"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Fitness bands"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Fitness bands texnik xususiyatlari",
+                    "properties": {
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery_life": {
+                        "type": "string",
+                        "description": "Ishlash vaqti"
+                      },
+                      "sensors": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Sensorlar"
+                      },
+                      "water_resistance": {
+                        "type": "string",
+                        "description": "Suvga chidamliligi (masalan, 5 ATM)"
+                      }
+                    },
+                    "required": [
+                      "screen_size",
+                      "battery_life",
+                      "sensors",
+                      "water_resistance"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cables and chargers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cables and chargers texnik xususiyatlari",
+                    "properties": {
+                      "output_power": {
+                        "type": "string",
+                        "description": "Chiquvchi quvvat (W)"
+                      },
+                      "connector_type": {
+                        "type": "string",
+                        "description": "Konnektor turi (Type-C, Lightning, Micro-USB)"
+                      },
+                      "length": {
+                        "type": "string",
+                        "description": "Uzunligi"
+                      }
+                    },
+                    "required": [
+                      "output_power",
+                      "connector_type",
+                      "length"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Smart gadgets"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Smart gadgets texnik xususiyatlari",
+                    "properties": {
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish protokoli (Bluetooth, Wi-Fi)"
+                      },
+                      "power_source": {
+                        "type": "string",
+                        "description": "Energiya manbai"
+                      },
+                      "features": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Asosiy funksiyalari"
+                      }
+                    },
+                    "required": [
+                      "connectivity",
+                      "power_source",
+                      "features"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Protection for watches and fitness bands"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Protection for watches and fitness bands texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Himoya turi (plyonka, shisha, g'ilof)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "material",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Office equipment components"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Office equipment components texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos ofis qurilmalari"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Komponent turi (kartrij, baraban va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Office equipment"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Office equipment texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Qurilma turi (Printer, Skaner, MFU, Shredder va h.k.)"
+                      },
+                      "print_speed": {
+                        "type": "string",
+                        "description": "Chop etish tezligi"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish turlari (USB, Wi-Fi, Ethernet)"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "print_speed",
+                      "connectivity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Accessories and office equipment care"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Accessories and office equipment care texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (tozalash salfetkasi, moy va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming consoles"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming consoles texnik xususiyatlari",
+                    "properties": {
+                      "storage_capacity": {
+                        "type": "string",
+                        "description": "Xotira sig'imi"
+                      },
+                      "max_resolution": {
+                        "type": "string",
+                        "description": "Maksimal ruxsat (4K, 8K, 1080p)"
+                      },
+                      "controller_included": {
+                        "type": "boolean",
+                        "description": "Geympad jamlanmada borligi"
+                      }
+                    },
+                    "required": [
+                      "storage_capacity",
+                      "max_resolution",
+                      "controller_included"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming mice"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming mice texnik xususiyatlari",
+                    "properties": {
+                      "dpi": {
+                        "type": "string",
+                        "description": "Maksimal DPI"
+                      },
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi (simli, simsiz)"
+                      },
+                      "buttons_count": {
+                        "type": "integer",
+                        "description": "Tugmalar soni"
+                      }
+                    },
+                    "required": [
+                      "dpi",
+                      "connection_type",
+                      "buttons_count"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming keyboards"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming keyboards texnik xususiyatlari",
+                    "properties": {
+                      "switch_type": {
+                        "type": "string",
+                        "description": "Klaviatura kalit turi (Mexanik, Membranali)"
+                      },
+                      "backlight": {
+                        "type": "string",
+                        "description": "Orqa yoritish turi (RGB, bitta rang)"
+                      },
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi"
+                      }
+                    },
+                    "required": [
+                      "switch_type",
+                      "backlight",
+                      "connection_type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming headsets"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming headsets texnik xususiyatlari",
+                    "properties": {
+                      "connection_type": {
+                        "type": "string",
+                        "description": "Ulanish turi"
+                      },
+                      "surround_sound": {
+                        "type": "boolean",
+                        "description": "Atroflicha ovoz (7.1 va h.k.) borligi"
+                      },
+                      "microphone": {
+                        "type": "boolean",
+                        "description": "Mikrofon borligi"
+                      }
+                    },
+                    "required": [
+                      "connection_type",
+                      "surround_sound",
+                      "microphone"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Games"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Games texnik xususiyatlari",
+                    "properties": {
+                      "platform": {
+                        "type": "string",
+                        "description": "O'yin platformasi (PS5, Xbox, PC, Nintendo)"
+                      },
+                      "genre": {
+                        "type": "string",
+                        "description": "Janri"
+                      },
+                      "storage_required": {
+                        "type": "string",
+                        "description": "Talab etiladigan xotira"
+                      }
+                    },
+                    "required": [
+                      "platform",
+                      "genre",
+                      "storage_required"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming mouse pads"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming mouse pads texnik xususiyatlari",
+                    "properties": {
+                      "dimensions": {
+                        "type": "string",
+                        "description": "O'lchamlari"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      },
+                      "backlight": {
+                        "type": "boolean",
+                        "description": "Yoritish tizimi borligi"
+                      }
+                    },
+                    "required": [
+                      "dimensions",
+                      "material",
+                      "backlight"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming monitors"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming monitors texnik xususiyatlari",
+                    "properties": {
+                      "refresh_rate": {
+                        "type": "string",
+                        "description": "Yangilanish chastotasi (Hz)"
+                      },
+                      "response_time": {
+                        "type": "string",
+                        "description": "Reaksiya vaqti (ms)"
+                      },
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "resolution": {
+                        "type": "string",
+                        "description": "Ekran ruxsati"
+                      }
+                    },
+                    "required": [
+                      "refresh_rate",
+                      "response_time",
+                      "screen_size",
+                      "resolution"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming laptops"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming laptops texnik xususiyatlari",
+                    "properties": {
+                      "processor": {
+                        "type": "string",
+                        "description": "Protsessor modeli"
+                      },
+                      "ram": {
+                        "type": "string",
+                        "description": "Tezkor xotira (RAM)"
+                      },
+                      "storage": {
+                        "type": "string",
+                        "description": "Xotira (SSD)"
+                      },
+                      "gpu": {
+                        "type": "string",
+                        "description": "Grafik karta (GPU)"
+                      },
+                      "screen_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "refresh_rate": {
+                        "type": "string",
+                        "description": "Ekran yangilanish chastotasi (Hz)"
+                      }
+                    },
+                    "required": [
+                      "processor",
+                      "ram",
+                      "storage",
+                      "gpu",
+                      "screen_size",
+                      "refresh_rate"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Gaming wheels and pedals"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Gaming wheels and pedals texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi platformalar"
+                      },
+                      "rotation_angle": {
+                        "type": "string",
+                        "description": "Burilish burchagi (masalan, 900 gradus)"
+                      },
+                      "force_feedback": {
+                        "type": "boolean",
+                        "description": "Teskari aloqa (Force Feedback) borligi"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "rotation_angle",
+                      "force_feedback"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "VR headsets"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "VR headsets texnik xususiyatlari",
+                    "properties": {
+                      "resolution_per_eye": {
+                        "type": "string",
+                        "description": "Har bir ko'z uchun ruxsat"
+                      },
+                      "refresh_rate": {
+                        "type": "string",
+                        "description": "Yangilanish chastotasi"
+                      },
+                      "field_of_view": {
+                        "type": "string",
+                        "description": "Ko'rish burchagi (FOV)"
+                      },
+                      "tracking_type": {
+                        "type": "string",
+                        "description": "Kuzatuv (Tracking) turi"
+                      }
+                    },
+                    "required": [
+                      "resolution_per_eye",
+                      "refresh_rate",
+                      "field_of_view",
+                      "tracking_type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Photography equipment"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Photography equipment texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Uskuna turi (shtativ, yoritgich va h.k.)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mosligi"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Photo and video cameras"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Photo and video cameras texnik xususiyatlari",
+                    "properties": {
+                      "sensor_resolution": {
+                        "type": "string",
+                        "description": "Sensor o'lchami (Megapiksel)"
+                      },
+                      "optical_zoom": {
+                        "type": "string",
+                        "description": "Optik yaqinlashtirish (Zoom)"
+                      },
+                      "video_resolution": {
+                        "type": "string",
+                        "description": "Maksimal video ruxsati (4K, 8K)"
+                      },
+                      "sensor_size": {
+                        "type": "string",
+                        "description": "Sensor fizik o'lchami"
+                      }
+                    },
+                    "required": [
+                      "sensor_resolution",
+                      "optical_zoom",
+                      "video_resolution",
+                      "sensor_size"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Photo and video camera accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Photo and video camera accessories texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi kameralar"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (ob'ektiv, filtr, sumka va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "USB hubs"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "USB hubs texnik xususiyatlari",
+                    "properties": {
+                      "ports_count": {
+                        "type": "integer",
+                        "description": "Portlar soni"
+                      },
+                      "interface": {
+                        "type": "string",
+                        "description": "Ulanish interfeysi (Type-C, USB 3.0)"
+                      },
+                      "power_delivery": {
+                        "type": "boolean",
+                        "description": "Power Delivery (quvvat uzatish) borligi"
+                      }
+                    },
+                    "required": [
+                      "ports_count",
+                      "interface",
+                      "power_delivery"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Battery chargers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Battery chargers texnik xususiyatlari",
+                    "properties": {
+                      "slots_count": {
+                        "type": "integer",
+                        "description": "Batareyalar uchun slotlar soni"
+                      },
+                      "output_current": {
+                        "type": "string",
+                        "description": "Chiquvchi tok kuchi"
+                      },
+                      "supported_types": {
+                        "type": "string",
+                        "description": "Qo'llab-quvvatlanadigan batareya turlari (AA, AAA, 18650 va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "slots_count",
+                      "output_current",
+                      "supported_types"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Surge protectors"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Surge protectors texnik xususiyatlari",
+                    "properties": {
+                      "outlets_count": {
+                        "type": "integer",
+                        "description": "Rozetkalar soni"
+                      },
+                      "cable_length": {
+                        "type": "string",
+                        "description": "Kabel uzunligi"
+                      },
+                      "max_load": {
+                        "type": "string",
+                        "description": "Maksimal yuklama quvvati (W)"
+                      }
+                    },
+                    "required": [
+                      "outlets_count",
+                      "cable_length",
+                      "max_load"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Connectors"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Connectors texnik xususiyatlari",
+                    "properties": {
+                      "connector_type": {
+                        "type": "string",
+                        "description": "Konnektor turi (RJ45, HDMI, BNC va h.k.)"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      }
+                    },
+                    "required": [
+                      "connector_type",
+                      "material"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cable protectors"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cable protectors texnik xususiyatlari",
+                    "properties": {
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi kabel diametri"
+                      }
+                    },
+                    "required": [
+                      "material",
+                      "compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Extension cords"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Extension cords texnik xususiyatlari",
+                    "properties": {
+                      "cable_length": {
+                        "type": "string",
+                        "description": "Kabel uzunligi"
+                      },
+                      "outlets_count": {
+                        "type": "integer",
+                        "description": "Rozetkalar soni"
+                      },
+                      "max_load": {
+                        "type": "string",
+                        "description": "Maksimal quvvati"
+                      }
+                    },
+                    "required": [
+                      "cable_length",
+                      "outlets_count",
+                      "max_load"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Rechargeable batteries"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Rechargeable batteries texnik xususiyatlari",
+                    "properties": {
+                      "battery_type": {
+                        "type": "string",
+                        "description": "Batareya turi (AA, AAA, 18650, Li-Ion)"
+                      },
+                      "capacity": {
+                        "type": "string",
+                        "description": "Sig'imi (mAh)"
+                      },
+                      "voltage": {
+                        "type": "string",
+                        "description": "Kuchlanishi (V)"
+                      }
+                    },
+                    "required": [
+                      "battery_type",
+                      "capacity",
+                      "voltage"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cable holders"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cable holders texnik xususiyatlari",
+                    "properties": {
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      },
+                      "capacity": {
+                        "type": "integer",
+                        "description": "Kabel sig'imi soni"
+                      }
+                    },
+                    "required": [
+                      "material",
+                      "capacity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Splitters"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Splitters texnik xususiyatlari",
+                    "properties": {
+                      "input_type": {
+                        "type": "string",
+                        "description": "Kirish interfeysi"
+                      },
+                      "output_type": {
+                        "type": "string",
+                        "description": "Chiqish interfeysi"
+                      },
+                      "ports_count": {
+                        "type": "integer",
+                        "description": "Chiquvchi portlar soni"
+                      }
+                    },
+                    "required": [
+                      "input_type",
+                      "output_type",
+                      "ports_count"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Power splitters"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Power splitters texnik xususiyatlari",
+                    "properties": {
+                      "outlets_count": {
+                        "type": "integer",
+                        "description": "Rozetkalar soni"
+                      },
+                      "max_power": {
+                        "type": "string",
+                        "description": "Maksimal quvvati"
+                      }
+                    },
+                    "required": [
+                      "outlets_count",
+                      "max_power"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cable organizers"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cable organizers texnik xususiyatlari",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Tashkilotchi turi (klips, lenta, quti va h.k.)"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      }
+                    },
+                    "required": [
+                      "type",
+                      "material"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Docking stations"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Docking stations texnik xususiyatlari",
+                    "properties": {
+                      "ports_list": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Portlar ro'yxati"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keladigan qurilmalar"
+                      },
+                      "power_delivery": {
+                        "type": "string",
+                        "description": "Zaryadlash quvvati"
+                      }
+                    },
+                    "required": [
+                      "ports_list",
+                      "compatibility",
+                      "power_delivery"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Solar panels and batteries"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Solar panels and batteries texnik xususiyatlari",
+                    "properties": {
+                      "power_output": {
+                        "type": "string",
+                        "description": "Chiquvchi quvvat (W)"
+                      },
+                      "efficiency": {
+                        "type": "string",
+                        "description": "Foydali ish koeffitsienti (FIK)"
+                      },
+                      "capacity": {
+                        "type": "string",
+                        "description": "Akkumulyator sig'imi (agar bo'lsa)"
+                      },
+                      "dimensions": {
+                        "type": "string",
+                        "description": "O'lchamlari"
+                      }
+                    },
+                    "required": [
+                      "power_output",
+                      "efficiency",
+                      "capacity",
+                      "dimensions"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Voltage converters"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Voltage converters texnik xususiyatlari",
+                    "properties": {
+                      "input_voltage": {
+                        "type": "string",
+                        "description": "Kirish kuchlanishi"
+                      },
+                      "output_voltage": {
+                        "type": "string",
+                        "description": "Chiqish kuchlanishi"
+                      },
+                      "max_power": {
+                        "type": "string",
+                        "description": "Maksimal quvvati (W)"
+                      }
+                    },
+                    "required": [
+                      "input_voltage",
+                      "output_voltage",
+                      "max_power"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Cable management boxes"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Cable management boxes texnik xususiyatlari",
+                    "properties": {
+                      "dimensions": {
+                        "type": "string",
+                        "description": "O'lchamlari"
+                      },
+                      "material": {
+                        "type": "string",
+                        "description": "Materiali"
+                      }
+                    },
+                    "required": [
+                      "dimensions",
+                      "material"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Electronic alarm clocks"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Electronic alarm clocks texnik xususiyatlari",
+                    "properties": {
+                      "display_type": {
+                        "type": "string",
+                        "description": "Ekran turi (LED, LCD)"
+                      },
+                      "power_source": {
+                        "type": "string",
+                        "description": "Energiya manbai"
+                      },
+                      "alarm_modes": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Budilnik rejimlari"
+                      }
+                    },
+                    "required": [
+                      "display_type",
+                      "power_source",
+                      "alarm_modes"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Projection clocks"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Projection clocks texnik xususiyatlari",
+                    "properties": {
+                      "projection_range": {
+                        "type": "string",
+                        "description": "Proeksiya masofasi"
+                      },
+                      "display_type": {
+                        "type": "string",
+                        "description": "Ekran turi"
+                      },
+                      "power_source": {
+                        "type": "string",
+                        "description": "Energiya manbai"
+                      }
+                    },
+                    "required": [
+                      "projection_range",
+                      "display_type",
+                      "power_source"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Radio alarm clocks"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Radio alarm clocks texnik xususiyatlari",
+                    "properties": {
+                      "radio_bands": {
+                        "type": "string",
+                        "description": "Radio diapazonlari (FM, AM)"
+                      },
+                      "display_type": {
+                        "type": "string",
+                        "description": "Ekran turi"
+                      },
+                      "power_source": {
+                        "type": "string",
+                        "description": "Energiya manbai"
+                      }
+                    },
+                    "required": [
+                      "radio_bands",
+                      "display_type",
+                      "power_source"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Scent alarm clocks and cartridges"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Scent alarm clocks and cartridges texnik xususiyatlari",
+                    "properties": {
+                      "scents_list": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Mavjud hidlar ro'yxati"
+                      },
+                      "capacity": {
+                        "type": "string",
+                        "description": "Kartrij sig'imi"
+                      }
+                    },
+                    "required": [
+                      "scents_list",
+                      "capacity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Quadcopter accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Quadcopter accessories texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi kvadrokopterlar"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (propeller, himoya va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Quadcopters / Drones"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Quadcopters / Drones texnik xususiyatlari",
+                    "properties": {
+                      "flight_time": {
+                        "type": "string",
+                        "description": "Parvoz vaqti"
+                      },
+                      "camera_resolution": {
+                        "type": "string",
+                        "description": "Kamera ruxsati"
+                      },
+                      "control_range": {
+                        "type": "string",
+                        "description": "Boshqaruv masofasi"
+                      },
+                      "battery_capacity": {
+                        "type": "string",
+                        "description": "Batareya sig'imi"
+                      }
+                    },
+                    "required": [
+                      "flight_time",
+                      "camera_resolution",
+                      "control_range",
+                      "battery_capacity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Video surveillance"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Video surveillance texnik xususiyatlari",
+                    "properties": {
+                      "camera_resolution": {
+                        "type": "string",
+                        "description": "Kamera o'lchami/ruxsati"
+                      },
+                      "night_vision_range": {
+                        "type": "string",
+                        "description": "Tungi ko'rish masofasi"
+                      },
+                      "viewing_angle": {
+                        "type": "string",
+                        "description": "Ko'rish burchagi"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish turi (Wi-Fi, PoE, Simli)"
+                      }
+                    },
+                    "required": [
+                      "camera_resolution",
+                      "night_vision_range",
+                      "viewing_angle",
+                      "connectivity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Smart home"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Smart home texnik xususiyatlari",
+                    "properties": {
+                      "protocol": {
+                        "type": "string",
+                        "description": "Aloqa protokoli (Zigbee, Wi-Fi, Z-Wave)"
+                      },
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi ekotizim (Mi Home, Apple HomeKit va h.k.)"
+                      },
+                      "features": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Funksiyalari"
+                      }
+                    },
+                    "required": [
+                      "protocol",
+                      "compatibility",
+                      "features"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Home security"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Home security texnik xususiyatlari",
+                    "properties": {
+                      "sensor_type": {
+                        "type": "string",
+                        "description": "Sensor turi (harakat, eshik ochilishi, tutun va h.k.)"
+                      },
+                      "alarm_sound_level": {
+                        "type": "string",
+                        "description": "Siren ovoz balandligi (dB)"
+                      },
+                      "connectivity": {
+                        "type": "string",
+                        "description": "Ulanish protokoli"
+                      }
+                    },
+                    "required": [
+                      "sensor_type",
+                      "alarm_sound_level",
+                      "connectivity"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Telescopes"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Telescopes texnik xususiyatlari",
+                    "properties": {
+                      "aperture": {
+                        "type": "string",
+                        "description": "Apertura o'lchami (mm)"
+                      },
+                      "focal_length": {
+                        "type": "string",
+                        "description": "Fokus masofasi (mm)"
+                      },
+                      "magnification": {
+                        "type": "string",
+                        "description": "Kattalashtirish darajasi"
+                      },
+                      "mount_type": {
+                        "type": "string",
+                        "description": "Montaj turi (Ekvatorial, Azimutal)"
+                      }
+                    },
+                    "required": [
+                      "aperture",
+                      "focal_length",
+                      "magnification",
+                      "mount_type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Eyepieces"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Eyepieces texnik xususiyatlari",
+                    "properties": {
+                      "focal_length": {
+                        "type": "string",
+                        "description": "Fokus masofasi (mm)"
+                      },
+                      "barrel_size": {
+                        "type": "string",
+                        "description": "O'rnatish o'lchami (inch)"
+                      },
+                      "field_of_view": {
+                        "type": "string",
+                        "description": "Ko'rish maydoni (FOV)"
+                      }
+                    },
+                    "required": [
+                      "focal_length",
+                      "barrel_size",
+                      "field_of_view"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Microscopes"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Microscopes texnik xususiyatlari",
+                    "properties": {
+                      "magnification_range": {
+                        "type": "string",
+                        "description": "Kattalashtirish oralig'i (masalan, 40x-1600x)"
+                      },
+                      "light_source": {
+                        "type": "string",
+                        "description": "Yoritish manbai (LED, Halogen)"
+                      },
+                      "head_type": {
+                        "type": "string",
+                        "description": "Kuzatuv boshi turi (Monokulyar, Binokulyar)"
+                      }
+                    },
+                    "required": [
+                      "magnification_range",
+                      "light_source",
+                      "head_type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Theater binoculars"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Theater binoculars texnik xususiyatlari",
+                    "properties": {
+                      "magnification": {
+                        "type": "string",
+                        "description": "Kattalashtirish darajasi"
+                      },
+                      "objective_lens_diameter": {
+                        "type": "string",
+                        "description": "Ob'ektiv linza diametri"
+                      },
+                      "field_of_view": {
+                        "type": "string",
+                        "description": "Ko'rish maydoni"
+                      }
+                    },
+                    "required": [
+                      "magnification",
+                      "objective_lens_diameter",
+                      "field_of_view"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Microscope accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Microscope accessories texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos mikroskoplar"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (shisha, kamera va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Telescope accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Telescope accessories texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos teleskoplar"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (linza Barlow, adapter va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "GPS trackers and beacons"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "GPS trackers and beacons texnik xususiyatlari",
+                    "properties": {
+                      "battery_life": {
+                        "type": "string",
+                        "description": "Kutish rejimidagi ishlash vaqti"
+                      },
+                      "accuracy": {
+                        "type": "string",
+                        "description": "Joylashuv aniqligi"
+                      },
+                      "network_compatibility": {
+                        "type": "string",
+                        "description": "Tarmoq mosligi (2G, 4G, NB-IoT)"
+                      }
+                    },
+                    "required": [
+                      "battery_life",
+                      "accuracy",
+                      "network_compatibility"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Hiking navigators"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Hiking navigators texnik xususiyatlari",
+                    "properties": {
+                      "display_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "battery_life": {
+                        "type": "string",
+                        "description": "Ishlash vaqti"
+                      },
+                      "waterproofing": {
+                        "type": "string",
+                        "description": "Suvga chidamlilik standarti"
+                      },
+                      "map_support": {
+                        "type": "boolean",
+                        "description": "Xarita qo'llab-quvvatlashi"
+                      }
+                    },
+                    "required": [
+                      "display_size",
+                      "battery_life",
+                      "waterproofing",
+                      "map_support"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Car navigators"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Car navigators texnik xususiyatlari",
+                    "properties": {
+                      "display_size": {
+                        "type": "string",
+                        "description": "Ekran o'lchami"
+                      },
+                      "storage_capacity": {
+                        "type": "string",
+                        "description": "Xotira sig'imi (xaritalar uchun)"
+                      },
+                      "map_support": {
+                        "type": "boolean",
+                        "description": "Xarita yuklash imkoniyati"
+                      }
+                    },
+                    "required": [
+                      "display_size",
+                      "storage_capacity",
+                      "map_support"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Electronic compasses"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Electronic compasses texnik xususiyatlari",
+                    "properties": {
+                      "accuracy": {
+                        "type": "string",
+                        "description": "Aniq ko'rsatish darajasi"
+                      },
+                      "display": {
+                        "type": "string",
+                        "description": "Ekran turi"
+                      },
+                      "water_resistance": {
+                        "type": "string",
+                        "description": "Suvga chidamlilik darajasi"
+                      }
+                    },
+                    "required": [
+                      "accuracy",
+                      "display",
+                      "water_resistance"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "name": {
+              "const": "Navigator accessories"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "specs": {
+                    "type": "object",
+                    "description": "Navigator accessories texnik xususiyatlari",
+                    "properties": {
+                      "compatibility": {
+                        "type": "string",
+                        "description": "Mos keluvchi navigatorlar"
+                      },
+                      "type": {
+                        "type": "string",
+                        "description": "Aksessuar turi (ushlagich, quvvatlagich va h.k.)"
+                      }
+                    },
+                    "required": [
+                      "compatibility",
+                      "type"
+                    ]
+                  }
+                },
+                "required": [
+                  "specs"
+                ]
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
